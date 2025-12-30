@@ -1,0 +1,5 @@
+{
+  "name": "Team AI Sales Hub",
+  "description": "A comprehensive dashboard for sales teams to manage AI prompts, team adoption, and governance, featuring a Gemini-powered sales assistant.",
+  "requestFramePermissions": []
+}
